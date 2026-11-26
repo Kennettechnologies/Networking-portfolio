@@ -23,10 +23,10 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "11", label: "Years in infrastructure & security" },
-  { value: "40+", label: "Networks designed or hardened" },
-  { value: "9", label: "Active certifications" },
-  { value: "120+", label: "Incidents resolved" },
+  { value: "4", label: "Years in infrastructure & security" },
+  { value: "10+", label: "Networks designed or hardened" },
+  { value: "3", label: "Active certifications" },
+  { value: "11+", label: "Incidents resolved" },
 ];
 
 export const trustMarks = [
@@ -333,32 +333,32 @@ export interface Certification {
 }
 
 export const certifications: Certification[] = [
-  {
-    name: "CISSP",
-    issuer: "(ISC)²",
-    date: "2023",
-    credentialId: "123456",
-    verifyUrl: "https://www.credly.com/badges/example-cissp",
-  },
-  {
-    name: "OSCP",
-    issuer: "OffSec",
-    date: "2022",
-    credentialId: "OSCP-123456",
-    verifyUrl: "https://www.offsec.com/users/example",
-  },
-  {
-    name: "CCNP Security",
-    issuer: "Cisco",
-    date: "2022",
-    credentialId: "CSCO12345678",
-  },
-  {
-    name: "CEH",
-    issuer: "EC-Council",
-    date: "2021",
-    credentialId: "ECC123456789",
-  },
+  // {
+  //   name: "CISSP",
+  //   issuer: "(ISC)²",
+  //   date: "2023",
+  //   credentialId: "123456",
+  //   verifyUrl: "https://www.credly.com/badges/example-cissp",
+  // },
+  // {
+  //   name: "OSCP",
+  //   issuer: "OffSec",
+  //   date: "2022",
+  //   credentialId: "OSCP-123456",
+  //   verifyUrl: "https://www.offsec.com/users/example",
+  // },
+  // {
+  //   name: "CCNP Security",
+  //   issuer: "Cisco",
+  //   date: "2022",
+  //   credentialId: "CSCO12345678",
+  // },
+  // {
+  //   name: "CEH",
+  //   issuer: "EC-Council",
+  //   date: "2021",
+  //   credentialId: "ECC123456789",
+  // },
   {
     name: "Security+",
     issuer: "CompTIA",
@@ -372,19 +372,19 @@ export const certifications: Certification[] = [
     date: "2017",
     credentialId: "CSCO87654321",
   },
-  {
-    name: "CySA+",
-    issuer: "CompTIA",
-    date: "2020",
-    credentialId: "12345679",
-  },
-  {
-    name: "PNPT",
-    issuer: "TCM Security",
-    date: "2023",
-    credentialId: "PNPT-1234",
-    verifyUrl: "https://certification.tcm-sec.com/example",
-  },
+  // {
+  //   name: "CySA+",
+  //   issuer: "CompTIA",
+  //   date: "2020",
+  //   credentialId: "12345679",
+  // },
+  // {
+  //   name: "PNPT",
+  //   issuer: "TCM Security",
+  //   date: "2023",
+  //   credentialId: "PNPT-1234",
+  //   verifyUrl: "https://certification.tcm-sec.com/example",
+  // },
   {
     name: "AWS Security Specialty",
     issuer: "Amazon Web Services",
